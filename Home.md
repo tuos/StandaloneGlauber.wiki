@@ -38,6 +38,7 @@ runAndSaveNtuple(10000,"Pb","Pb",68.2,0.4,"glauber_PbPb_Cross682_v1p5_10k.root")
 ## Systematic uncertainty for each source in percent
 
 sys = |Npart_sys-Npart_default|/Npart_default
+(For each source, you will get two sys uncertainties from the two files. You can choose the larger one as the systematic from this source)
 
 ## Total systematic uncertainty in percent
 
