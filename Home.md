@@ -1,9 +1,9 @@
-Default production:
+# Default production:
 
 runAndSaveNtuple(10000,"Pb","Pb",67.6,0.4,"glauber_PbPb_default_v1p5_10k.root")
 
 
-Systematic for radius:
+# Systematic for radius:
 
 line 367: fR = 6.62 -> fR = 6.56 
 runAndSaveNtuple(10000,"Pb","Pb",67.6,0.4,"glauber_PbPb_R656_v1p5_10k.root")
@@ -12,7 +12,7 @@ line 367: fR = 6.56 -> fR = 6.68
 runAndSaveNtuple(10000,"Pb","Pb",67.6,0.4,"glauber_PbPb_R668_v1p5_10k.root")
 
 
-Systematic for skin depth:
+# Systematic for skin depth:
 
 line 367: fR = 6.62 (default), and fA = 0.546 -> fA = 0.536
 runAndSaveNtuple(10000,"Pb","Pb",67.6,0.4,"glauber_PbPb_Skin536_v1p5_10k.root")
@@ -21,7 +21,7 @@ line 367: fR = 6.62 (default), and fA = 0.556
 runAndSaveNtuple(10000,"Pb","Pb",67.6,0.4,"glauber_PbPb_Skin556_v1p5_10k.root")
 
 
-Systematic for cross section:
+# Systematic for cross section:
 
 line 367: all parameters change to default
 
