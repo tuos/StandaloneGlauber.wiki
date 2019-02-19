@@ -41,7 +41,7 @@ sys = |Npart_sys-Npart_default|/Npart_default
 
 ## Total systematic uncertainty
 
-total_sys = sqrt( sys_Radius*sys_Radius + sys_SkinDepth*sys_SkinDepth + sys_CrossSection*sys_CrossSection)
+total_sys = sqrt( sys_Radius * sys_Radius + sys_SkinDepth * sys_SkinDepth + sys_CrossSection * sys_CrossSection)
 
 
 
