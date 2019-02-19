@@ -46,6 +46,8 @@ runAndSaveNtuple(10000,"Pb","Pb",68.2,0.4,"glauber_PbPb_Cross682_v1p5_10k.root")
 total_sys = sqrt( sys_Radius * sys_Radius + sys_SkinDepth * sys_SkinDepth + sys_CrossSection * sys_CrossSection)
 
 
+# Homework: 
 
+Estimate the total systematic uncertainty for Npart and Ncoll (all the events in the files, no centrality selection)
 
 
