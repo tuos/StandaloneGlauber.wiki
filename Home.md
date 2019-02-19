@@ -39,7 +39,7 @@ runAndSaveNtuple(10000,"Pb","Pb",68.2,0.4,"glauber_PbPb_Cross682_v1p5_10k.root")
 
 sys = |Npart_sys-Npart_default|/Npart_default
 
-## Total systematic uncertainty
+## Total systematic uncertainty in percent
 
 total_sys = sqrt( sys_Radius * sys_Radius + sys_SkinDepth * sys_SkinDepth + sys_CrossSection * sys_CrossSection)
 
